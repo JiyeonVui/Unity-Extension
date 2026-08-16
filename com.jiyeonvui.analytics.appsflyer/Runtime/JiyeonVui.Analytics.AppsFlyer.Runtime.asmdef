@@ -1,0 +1,5 @@
+{
+  "name": "JiyeonVui.Analytics.AppsFlyer.Runtime",
+  "rootNamespace": "JiyeonVui.Analytics.AppsFlyer",
+  "references": [ "JiyeonVui.Analytics.Runtime" ]
+}

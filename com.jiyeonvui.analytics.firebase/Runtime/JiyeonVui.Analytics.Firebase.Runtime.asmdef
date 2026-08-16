@@ -1,0 +1,5 @@
+{
+  "name": "JiyeonVui.Analytics.Firebase.Runtime",
+  "rootNamespace": "JiyeonVui.Analytics.Firebase",
+  "references": [ "JiyeonVui.Analytics.Runtime" ]
+}
